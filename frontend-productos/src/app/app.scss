@@ -1,0 +1,105 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+font-family:
+'Segoe UI',
+sans-serif;
+}
+
+body{
+
+min-height:100vh;
+
+background:
+
+linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#111827
+);
+
+background-size:400% 400%;
+
+animation:fondo 12s ease infinite;
+
+color:white;
+
+}
+
+@keyframes fondo{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.menu{
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+padding:20px;
+
+backdrop-filter:blur(20px);
+
+background:
+
+rgba(
+255,
+255,
+255,
+0.05
+);
+
+border-bottom:
+
+1px solid
+rgba(
+255,
+255,
+255,
+0.1
+);
+
+}
+
+.menu a{
+
+color:#38bdf8;
+
+text-decoration:none;
+
+font-size:18px;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.menu a:hover{
+
+color:#67e8f9;
+
+text-shadow:
+
+0 0 20px #06b6d4;
+
+transform:translateY(-2px);
+
+}

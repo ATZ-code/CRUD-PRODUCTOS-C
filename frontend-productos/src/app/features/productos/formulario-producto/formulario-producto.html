@@ -1,0 +1,54 @@
+<div class="container">
+  <h2>Registrar Producto</h2>
+
+  <form (ngSubmit)="guardarProducto()">
+
+    <label>Código</label>
+    <input
+      type="text"
+      [(ngModel)]="producto.codigo"
+      name="codigo"
+      required>
+
+    <label>Nombre</label>
+    <input
+      type="text"
+      [(ngModel)]="producto.nombre"
+      name="nombre"
+      required>
+
+    <label>Descripción</label>
+    <input
+      type="text"
+      [(ngModel)]="producto.descripcion"
+      name="descripcion">
+
+    <label>Precio</label>
+    <input
+      type="number"
+      [(ngModel)]="producto.precio"
+      name="precio"
+      required>
+
+    <label>Cantidad</label>
+    <input
+      type="number"
+      [(ngModel)]="producto.cantidad"
+      name="cantidad"
+      required>
+
+    <label>Estado</label>
+    <select
+      [(ngModel)]="producto.estado"
+      name="estado">
+
+      <option value="Disponible">Disponible</option>
+      <option value="Agotado">Agotado</option>
+    </select>
+
+    <button type="submit">
+      Guardar Producto
+    </button>
+
+  </form>
+</div>

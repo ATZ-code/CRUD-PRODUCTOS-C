@@ -1,0 +1,76 @@
+<div class="container">
+  <h2>Lista de Productos</h2>
+
+  <p>Total productos: {{ productos.length }}</p>
+  
+  <table>
+    <hr>
+
+<div *ngIf="productoEditando">
+
+  <h3>Editar Producto</h3>
+
+  <input
+    type="text"
+    [(ngModel)]="productoEditando.codigo"
+    placeholder="Código">
+
+  <input
+    type="text"
+    [(ngModel)]="productoEditando.nombre"
+    placeholder="Nombre">
+
+  <input
+    type="number"
+    [(ngModel)]="productoEditando.precio"
+    placeholder="Precio">
+
+  <input
+    type="number"
+    [(ngModel)]="productoEditando.cantidad"
+    placeholder="Cantidad">
+
+  <input
+    type="text"
+    [(ngModel)]="productoEditando.estado"
+    placeholder="Estado">
+
+  <br><br>
+
+  <button (click)="actualizarProducto()">
+    Guardar Cambios
+  </button>
+
+</div>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Código</th>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Cantidad</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tr *ngFor="let producto of productos">
+  <td>{{ producto.id }}</td>
+  <td>{{ producto.codigo }}</td>
+  <td>{{ producto.nombre }}</td>
+  <td>{{ producto.precio }}</td>
+  <td>{{ producto.cantidad }}</td>
+  <td>{{ producto.estado }}</td>
+
+  <td>
+  <button (click)="editarProducto(producto)">
+    Editar
+  </button>
+
+  <button (click)="eliminarProducto(producto.id!)">
+    Eliminar
+  </button>
+</td>
+</tr>
+  </table>
+</div>
